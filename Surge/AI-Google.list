@@ -1,10 +1,11 @@
 # NAME: GoogleAI
 # AUTHOR: OnePiece Studio
-# UPDATED: 2026-11-25 19:58:45
+# UPDATED: 2026-12-09 01:32:21
 # DOMAIN: 25
 # DOMAIN-SUFFIX: 23
 # DOMAIN-KEYWORD: 1
-# TOTAL: 49
+# PROCESS-NAME: 2
+# TOTAL: 51
 
 # AI.list 的 Google 子集, 与 AI.list 的 Google 段逐条一致, 改动时两处同步
 # 用法: 把 RULE-SET GoogleAI 放在 RULE-SET AI 之前，即可单独指定 Google AI 的出口

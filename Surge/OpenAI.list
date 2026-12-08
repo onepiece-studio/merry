@@ -1,9 +1,10 @@
 # NAME: OpenAI
 # AUTHOR: OnePiece Studio
-# UPDATED: 2026-11-25 19:58:45
+# UPDATED: 2026-12-09 01:32:21
 # DOMAIN: 10
 # DOMAIN-SUFFIX: 11
-# TOTAL: 21
+# PROCESS-NAME: 2
+# TOTAL: 23
 
 # 本清单与 AI.list 中对应的 OpenAI 条目逐条同步。
 # 如需单独指定 OpenAI 的出口，把 RULE-SET OpenAI 放在 RULE-SET AI 之前。

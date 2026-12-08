@@ -1,12 +1,13 @@
 # NAME: AI
 # AUTHOR: OnePiece Studio
-# UPDATED: 2026-11-25 19:58:45
+# UPDATED: 2026-12-09 01:32:21
 # DOMAIN: 53
 # DOMAIN-SUFFIX: 96
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 2
 # IP-CIDR6: 1
-# TOTAL: 153
+# PROCESS-NAME: 6
+# TOTAL: 159
 
 # 收录标准: 只收主流海外 AI 服务自身使用的域名, 国内厂商不收
 # 多服务共享且无法按 host 区分的基础设施, 仅在其服务于主流 AI 服务时兜底保留整域

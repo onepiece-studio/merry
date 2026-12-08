@@ -1,11 +1,12 @@
 # NAME: Anthropic
 # AUTHOR: OnePiece Studio
-# UPDATED: 2026-11-25 19:58:45
+# UPDATED: 2026-12-09 01:32:21
 # DOMAIN: 7
 # DOMAIN-SUFFIX: 10
 # IP-CIDR: 2
 # IP-CIDR6: 1
-# TOTAL: 20
+# PROCESS-NAME: 2
+# TOTAL: 22
 
 # AI.list 的 Anthropic 子集，与 AI.list 的 Anthropic 段逐条一致，改动时两处同步
 # 用法: 把 RULE-SET Anthropic 放在 RULE-SET AI 之前，即可单独指定 Anthropic 服务的出口
