@@ -1,5 +1,10 @@
 # NAME: Sogou Input
-# UPDATED: 2025-10-02 00:45:00
+# AUTHOR: OnePiece Studio
+# UPDATED: 2025-10-02 01:27:46
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 8
+# TOTAL: 9
+
 DOMAIN-SUFFIX,account.sogou.com
 DOMAIN-SUFFIX,shouji.sogou.com
 DOMAIN-SUFFIX,pinyin.sogou.com

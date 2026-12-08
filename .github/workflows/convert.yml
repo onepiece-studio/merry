@@ -3,14 +3,20 @@ name: Convert Surge to Clash
 on:
   push:
     branches: [main]
-    paths: ['Surge/*.list']
+    paths: ['Surge/*.list', 'Scripts/format_surge_headers.py']
   workflow_run:
     workflows: ["Sync Upstream Rules"]
     types: [completed]
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   convert:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     if: >-
       github.event_name != 'workflow_run' ||
@@ -19,6 +25,10 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: main
+          fetch-depth: 0
+
+      - name: Format Surge headers
+        run: python3 Scripts/format_surge_headers.py
 
       - name: Convert rules
         run: bash Scripts/convert.sh
@@ -26,6 +36,6 @@ jobs:
       - name: Commit changes
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
-          file_pattern: 'Clash/'
-          commit_message: "chore: update clash rules"
+          file_pattern: 'Surge/ Clash/'
+          commit_message: "chore: update rule headers and Clash rules"
           branch: main

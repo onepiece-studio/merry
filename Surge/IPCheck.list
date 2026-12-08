@@ -1,5 +1,10 @@
 # NAME: IPCheck
-# UPDATED: 2026-09-07 00:00:00
+# AUTHOR: OnePiece Studio
+# UPDATED: 2026-11-16 20:04:44
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 41
+# TOTAL: 43
+
 # 出口 IP / IP 质量 / DNS 与 WebRTC 泄漏 / IPv6 / ASN 查询站点, 指到一个策略组后切节点看出口
 # 约定: 站点自有域名整域收 (含其 API / 探针子域); 站点前端直连的第三方 IP 源与 DNS 泄漏探针根域也收, 否则多源结果会混;
 #       不收大陆站 (ip.cn / ip138 / cip.cc / myip.ipip.net), 它们本就直连, 展示的正是"国内视角";

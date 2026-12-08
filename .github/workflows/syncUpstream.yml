@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   syncUpstream:
     runs-on: ubuntu-latest
@@ -18,8 +22,11 @@ jobs:
         run: |
           set -eo pipefail
           base=https://raw.githubusercontent.com/KIDA-MNESIA/gadgets/main/geosite
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
           while read -r src dst; do
-            curl -fsSL "$base/$src.list" -o "Surge/$dst.list"
+            curl -fsSL "$base/$src.list" -o "$tmp/$dst.list"
+            python3 Scripts/format_surge_headers.py --sync-body "$tmp/$dst.list" "Surge/$dst.list"
           done <<'LIST'
           hsbc HSBC
           hsbc-cn HSBC-CN

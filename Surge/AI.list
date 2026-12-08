@@ -1,5 +1,13 @@
 # NAME: AI
-# UPDATED: 2026-11-25 01:39:34
+# AUTHOR: OnePiece Studio
+# UPDATED: 2026-11-25 19:58:45
+# DOMAIN: 53
+# DOMAIN-SUFFIX: 96
+# DOMAIN-KEYWORD: 1
+# IP-CIDR: 2
+# IP-CIDR6: 1
+# TOTAL: 153
+
 # 收录标准: 只收主流海外 AI 服务自身使用的域名, 国内厂商不收
 # 多服务共享且无法按 host 区分的基础设施, 仅在其服务于主流 AI 服务时兜底保留整域
 # OpenAI.list 与本文件中对应的 OpenAI 条目逐条同步，需单独控制 OpenAI 出口时将其放在本规则集之前

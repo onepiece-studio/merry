@@ -127,10 +127,16 @@ https://cdn.jsdelivr.net/gh/onepiece-studio/merry@main/Surge/Modules/GoogleOneUl
 | `Clash/*.yaml` | [转换脚本](Scripts/convert.sh) 根据同名 Surge 规则集生成。需要调整规则时，修改对应的 `.list` 源文件。 |
 | `Surge/Modules/` | 可选的 Surge 模块。每个模块的 `.sgmodule` 配置和配套 JS 放在同一子目录，独立于分流规则转换流程。 |
 
-[同步工作流](.github/workflows/syncUpstream.yml) 每日更新上游规则。[转换工作流](.github/workflows/convert.yml) 在 `main` 收到 `Surge/*.list` 的变更或上游同步成功后运行，并自动提交 `Clash/` 中的变更。
+[同步工作流](.github/workflows/syncUpstream.yml) 每日检查并同步上游规则正文，无变化时不产生提交。[转换工作流](.github/workflows/convert.yml) 在 `main` 收到 `Surge/*.list`、`Scripts/format_surge_headers.py` 变更或上游同步成功后运行，自动刷新 `Surge/` 文件头并提交 `Surge/` 与 `Clash/` 中的变更。
 
-在仓库根目录运行以下命令可重新生成 Clash 规则文件，生成后用 `git diff -- Clash/` 查看差异。
+平时修改规则只需编辑 `Surge/*.list` 并推送，文件头和 `Clash/` 会由 GitHub Actions 自动补齐。如需在本地校验规则、重算已提交规则的文件头或生成 Clash 规则，可在仓库根目录运行：
 
 ```bash
-bash Scripts/convert.sh
+python3 Scripts/format_surge_headers.py --check   # 仅校验，不修改文件
+python3 Scripts/format_surge_headers.py           # 按 Git 提交历史刷新文件头
+bash Scripts/convert.sh                           # 生成 Clash 规则
 ```
+
+文件头沿用已有的 `NAME`，缺少时使用文件名，`AUTHOR` 统一为 `OnePiece Studio`。每行规则按类型计一次，文件头只列出实际出现的规则类型，最后的 `TOTAL` 为各类型数量之和。
+
+`UPDATED` 使用新加坡时间（UTC+8），严格取最近一次改动规则条目的 Git 提交时间（跳过仅刷新文件头、修改注释、重命名或复制的提交），由转换工作流在提交后统一刷新，避免本地修改时间与提交时间不一致导致的重复改动。

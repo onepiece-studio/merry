@@ -1,10 +1,12 @@
 # NAME: Broker
-# Current coverage: Futu / moomoo [富途牛牛] + Longbridge [长桥证券] + Tiger Brokers [老虎证券] + Charles Schwab [嘉信理财]
-# UPDATED: 2026-06-16
-# DOMAIN-SUFFIX: 68
+# AUTHOR: OnePiece Studio
+# UPDATED: 2026-06-16 13:34:10
 # DOMAIN: 18
+# DOMAIN-SUFFIX: 68
 # IP-CIDR: 63
 # TOTAL: 149
+
+# Current coverage: Futu / moomoo [富途牛牛] + Longbridge [长桥证券] + Tiger Brokers [老虎证券] + Charles Schwab [嘉信理财]
 DOMAIN-SUFFIX,futuhk.com
 DOMAIN-SUFFIX,futu.link
 DOMAIN-SUFFIX,futunn.com

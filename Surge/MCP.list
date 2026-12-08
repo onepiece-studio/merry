@@ -1,5 +1,10 @@
 # NAME: MCP
-# UPDATED: 2026-07-15 00:00:00
+# AUTHOR: OnePiece Studio
+# UPDATED: 2026-07-16 15:38:54
+# DOMAIN: 16
+# DOMAIN-SUFFIX: 1
+# TOTAL: 17
+
 # 通用远程 MCP host (Claude Code / Codex / Gemini 共用) — 自包含, 不依赖 AI.list
 # 约定: 单 host 用 DOMAIN 精确 (不误伤厂商 production API); 多子域共享 MCP 专用父域时用 DOMAIN-SUFFIX
 

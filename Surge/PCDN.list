@@ -1,5 +1,10 @@
 # NAME: PCDN
-# UPDATED: 2026-10-20 19:55:00
+# AUTHOR: OnePiece Studio
+# UPDATED: 2026-10-20 19:49:32
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 5
+# TOTAL: 9
+
 # B 站的 PCDN、MCDN 节点与直播 P2P, 拒绝后客户端回落正规 CDN
 # 约定: 至少两个独立来源确认是 PCDN / P2P, 且无拦截后功能损坏的报告才收; 当前只覆盖 B 站; 不用 KEYWORD / WILDCARD / IP
 
