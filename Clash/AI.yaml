@@ -19,6 +19,8 @@ payload:
   - DOMAIN,openai-api.arkoselabs.com
   - DOMAIN-SUFFIX,chatgpt.livekit.cloud
   - DOMAIN,crixet.com
+  - PROCESS-PATH-REGEX,^/Applications/ChatGPT\.app/
+  - PROCESS-NAME,codex
   - DOMAIN-SUFFIX,anthropic.com
   - DOMAIN-SUFFIX,clau.de
   - DOMAIN-SUFFIX,claude.ai
@@ -39,6 +41,8 @@ payload:
   - IP-CIDR,160.79.104.0/23,no-resolve
   - IP-CIDR,153.61.224.0/22,no-resolve
   - IP-CIDR6,2607:6bc0::/48,no-resolve
+  - PROCESS-PATH-REGEX,^/Applications/Claude\.app/
+  - PROCESS-NAME,claude
   - DOMAIN,gateway.ai.cloudflare.com
   - DOMAIN-SUFFIX,githubcopilot.com
   - DOMAIN-SUFFIX,microsoftonline.com
@@ -115,6 +119,8 @@ payload:
   - DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
   - DOMAIN,daily-cloudcode-pa.googleapis.com
   - DOMAIN-SUFFIX,antigravity-unleash.goog
+  - PROCESS-PATH-REGEX,^/Applications/Antigravity\.app/
+  - PROCESS-NAME,agy
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,groq.com

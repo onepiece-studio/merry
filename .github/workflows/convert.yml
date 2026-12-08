@@ -3,7 +3,7 @@ name: Convert Surge to Clash
 on:
   push:
     branches: [main]
-    paths: ['Surge/*.list', 'Scripts/format_surge_headers.py']
+    paths: ['Surge/*.list', 'Scripts/format_surge_headers.py', 'Scripts/convert.sh']
   workflow_run:
     workflows: ["Sync Upstream Rules"]
     types: [completed]

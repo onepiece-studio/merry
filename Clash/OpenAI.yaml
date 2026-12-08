@@ -20,3 +20,5 @@ payload:
   - DOMAIN,crixet.com
   - DOMAIN-SUFFIX,openai.azure.com
   - DOMAIN-SUFFIX,sora.com
+  - PROCESS-PATH-REGEX,^/Applications/ChatGPT\.app/
+  - PROCESS-NAME,codex

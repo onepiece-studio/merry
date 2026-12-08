@@ -50,6 +50,10 @@ DOMAIN-SUFFIX,chatgpt.livekit.cloud
 # > Prism
 DOMAIN,crixet.com
 
+# > OpenAI Process
+PROCESS-NAME,/Applications/ChatGPT.app/
+PROCESS-NAME,codex
+
 # > Anthropic
 # Core
 DOMAIN-SUFFIX,anthropic.com
@@ -80,6 +84,10 @@ DOMAIN,o1158394.ingest.us.sentry.io
 IP-CIDR,160.79.104.0/23,no-resolve
 IP-CIDR,153.61.224.0/22,no-resolve
 IP-CIDR6,2607:6bc0::/48,no-resolve
+
+# Process
+PROCESS-NAME,/Applications/Claude.app/
+PROCESS-NAME,claude
 
 # > Cloudflare AI Gateway
 DOMAIN,gateway.ai.cloudflare.com
@@ -212,6 +220,10 @@ DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity-unleash.goog
+
+# > Google Process
+PROCESS-NAME,/Applications/Antigravity.app/
+PROCESS-NAME,agy
 
 # > Grok
 DOMAIN-SUFFIX,x.ai

@@ -44,3 +44,7 @@ DOMAIN-SUFFIX,openai.azure.com
 
 # > Sora
 DOMAIN-SUFFIX,sora.com
+
+# > Process
+PROCESS-NAME,/Applications/ChatGPT.app/
+PROCESS-NAME,codex

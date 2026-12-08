@@ -83,3 +83,7 @@ DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity-unleash.goog
+
+# > Process
+PROCESS-NAME,/Applications/Antigravity.app/
+PROCESS-NAME,agy

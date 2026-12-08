@@ -48,3 +48,5 @@ payload:
   - DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
   - DOMAIN,daily-cloudcode-pa.googleapis.com
   - DOMAIN-SUFFIX,antigravity-unleash.goog
+  - PROCESS-PATH-REGEX,^/Applications/Antigravity\.app/
+  - PROCESS-NAME,agy

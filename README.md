@@ -127,7 +127,7 @@ https://cdn.jsdelivr.net/gh/onepiece-studio/merry@main/Surge/Modules/GoogleOneUl
 | `Clash/*.yaml` | [转换脚本](Scripts/convert.sh) 根据同名 Surge 规则集生成。需要调整规则时，修改对应的 `.list` 源文件。 |
 | `Surge/Modules/` | 可选的 Surge 模块。每个模块的 `.sgmodule` 配置和配套 JS 放在同一子目录，独立于分流规则转换流程。 |
 
-[同步工作流](.github/workflows/syncUpstream.yml) 每日检查并同步上游规则正文，无变化时不产生提交。[转换工作流](.github/workflows/convert.yml) 在 `main` 收到 `Surge/*.list`、`Scripts/format_surge_headers.py` 变更或上游同步成功后运行，自动刷新 `Surge/` 文件头并提交 `Surge/` 与 `Clash/` 中的变更。
+[同步工作流](.github/workflows/syncUpstream.yml) 每日检查并同步上游规则正文，无变化时不产生提交。[转换工作流](.github/workflows/convert.yml) 在 `main` 收到 `Surge/*.list`、`Scripts/format_surge_headers.py`、`Scripts/convert.sh` 变更或上游同步成功后运行，自动刷新 `Surge/` 文件头并提交 `Surge/` 与 `Clash/` 中的变更。
 
 平时修改规则只需编辑 `Surge/*.list` 并推送，文件头和 `Clash/` 会由 GitHub Actions 自动补齐。如需在本地校验规则、重算已提交规则的文件头或生成 Clash 规则，可在仓库根目录运行：
 
